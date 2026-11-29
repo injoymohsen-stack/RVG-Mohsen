@@ -1,9 +1,9 @@
-# fly.toml app configuration file generated for rvg-mohsen-cbekeg on 2026-11-26T20:18:56Z
+# fly.toml app configuration file generated for rvg-mohsennew on 2026-11-29T13:32:40Z
 #
 # See https://docs.fly.io/reference/configuration for information about how to use this file.
 #
 
-app = 'rvg-mohsen-cbekeg'
+app = 'rvg-mohsennew'
 primary_region = 'fra'
 
 [build]
